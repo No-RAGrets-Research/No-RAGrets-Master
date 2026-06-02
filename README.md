@@ -6,6 +6,10 @@ The master repository for the No-RAGrets scientific literature analysis platform
 
 [Watch the demo video](https://youtu.be/2yX1e5xogUQ)
 
+## Report
+
+[Read the project report (PDF)](report.pdf)
+
 ## Project Structure
 
 ```
